@@ -22,9 +22,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Draw the profile skyline
-        run: python3 scripts/draw_skyline.py
-
       - name: Commit & Push
         run: |
           git config user.name "github-actions[bot]"
