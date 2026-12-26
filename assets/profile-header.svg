@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="130" viewBox="0 0 600 130" role="img" aria-labelledby="title desc">
+  <title id="title">Pardeep Singh · blu3-bird</title>
+  <desc id="desc">A simple dark blue profile header with a small bird mark.</desc>
+  <rect width="600" height="130" rx="12" fill="#101a25"/>
+  <path d="M42 75c14 0 22-7 27-17-1 11-5 19-12 25 9 0 16-2 22-6-8 14-20 22-37 22 7-5 11-11 13-18-5 1-9-1-13-6z" fill="#81b7cf"/>
+  <text x="104" y="77" fill="#f0f5f6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="29" font-weight="600">Pardeep Singh</text>
+  <text x="105" y="106" fill="#9fb3be" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" letter-spacing="1">BLU3-BIRD / ARSON</text>
+  <path d="M42 116h516" stroke="#2d4654"/>
+</svg>
